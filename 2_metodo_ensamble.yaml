@@ -1,0 +1,49 @@
+directorios:
+  datasets: "../datasets"
+  exp: "../exp"
+
+dataset: "competencia_02.csv"
+futuro: 202106
+
+ganancias:
+  "BAJA+2": 1072500
+  "BAJA+1": -27500
+  "CONTINUA": -27500
+
+suavizado:
+  radio: 500
+
+visualizacion:
+  envios_min: 5000
+  envios_max: 17000
+
+epic:
+  - nombre: "epic-frac-02"
+    grupo: "Epic con frac"
+    archivo: "epic-frac-02/prob_202106_por_iter_semilla.txt"
+    cantidad: 128
+  - nombre: "epic-frac-03"
+    grupo: "Epic con frac"
+    archivo: "epic-frac-03/prob_202106_por_iter_semilla.txt"
+    cantidad: 128
+  - nombre: "epic-frac-06"
+    grupo: "Epic sin frac"
+    archivo: "epic-frac-06/prob_202106_por_iter_semilla.txt"
+    cantidad: 128
+  - nombre: "epic-frac-07"
+    grupo: "Epic sin frac"
+    archivo: "epic-frac-07/prob_202106_por_iter_semilla.txt"
+    cantidad: 128
+
+rare:
+  nombre: "rare02"
+  grupo: "BF con frac (Rare)"
+  archivo: "rare02/prob_202106_por_semilla.rds"
+  cantidad: 10
+
+baseline:
+  nombre: "BASELINE_230047"
+  grupo: "BF sin frac (Baseline)"
+  archivo: "BASELINE_230047/baseline_230047.csv"
+  columna_id: "ID"
+  cantidad: 15
