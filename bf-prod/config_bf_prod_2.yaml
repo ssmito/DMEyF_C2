@@ -1,6 +1,6 @@
 directorios:  # Definidos relativos al root del repo -> al leerse en el script se pasan a absolutas para respetar los setwd()
-  datasets: "../datasets"   #"C:/Users/Laura/Documents/DMEyF/datasets/"
-  exp: "../exp"             #"C:/Users/Laura/Documents/DMEyF/exp/"
+  datasets: "../../datasets"   #"C:/Users/Laura/Documents/DMEyF/datasets/"
+  exp: "../../exp"             #"C:/Users/Laura/Documents/DMEyF/exp/"
 
 
 etapa:
