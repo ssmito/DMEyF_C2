@@ -7,6 +7,8 @@
     - `README.md`
     - `.gitignore`
     - `1_ensemble.ipynb`
+    - `2_metodo_ensamble.ipynb`
+    - `2_metodo_ensamble.yaml`
     - **epic-prod/**
       - `wf-epic-prod.ipynb`
       - `config-epic-frac_1.yaml`
